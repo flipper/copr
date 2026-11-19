@@ -1,5 +1,5 @@
 Name:           naps2
-Version:        8.6.0
+Version:        8.6.1
 Release:        1%{?dist}
 Summary:        NAPS2 GTK desktop application
 
