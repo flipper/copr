@@ -42,3 +42,7 @@ fi
 
 %files
 %{_udevrulesdir}/70-keychron.rules
+
+%changelog
+* Thu Nov 26 2026 Flipper <contact@flipper.codes> - 1.0-1
+- Initial release
